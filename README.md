@@ -6,9 +6,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2582-pass-the-pillow](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/2582-pass-the-pillow) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Simulation
 |  |
 | ------- |
 | [2582-pass-the-pillow](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/2582-pass-the-pillow) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
+## Array
+|  |
+| ------- |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 <!---LeetCode Topics End-->
