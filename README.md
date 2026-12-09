@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2582-pass-the-pillow](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/2582-pass-the-pillow) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Simulation
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/The-Realme/Algorithm_de_DSA/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Prefix Sum
 |  |
